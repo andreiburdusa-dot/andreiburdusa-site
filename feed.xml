@@ -5,8 +5,16 @@
     <link>https://andreiburdusa.site</link>
     <description>Poet, analist, filosof. Nouă volume de poezie. Seria Lentilele și Entitatea.</description>
     <language>ro</language>
-    <lastBuildDate>Tue, 04 Aug 2026 12:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:00:00 +0200</lastBuildDate>
     <atom:link href="https://andreiburdusa.site/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>În loc de necrolog</title>
+      <link>https://andreiburdusa.site/in-loc-de-necrolog.html</link>
+      <description>să nu mă numeri printre cei plecați / să nu mă cauți printre cei de ieri. Poem cântat în română, greacă și sârbă.</description>
+      <pubDate>Mon, 21 Dec 2026 04:00:00 +0200</pubDate>
+      <guid>https://andreiburdusa.site/in-loc-de-necrolog.html</guid>
+    </item>
 
     <item>
       <title>descântec de dragobete</title>
